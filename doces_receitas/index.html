@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doces Receitas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="faixa"></div>
+
+        <nav>
+            <a href="#campoPesquisa">Receitas</a>
+            <a href="criar.html">Criar</a>
+             <a href="login.html">Login</a>
+        </nav>
+
+        <img class="logo" src="imagens/logo2-removebg-preview.png" alt="Logo Doces Receitas">
+        <h1>Procurando alguma receita?</h1>
+
+        <form id="formPesquisa" class="pesquisa">
+            <input type="text" id="campoPesquisa" >
+            <button type="button">🔍︎</button>
+        </form>
+    </header>
+
+    <main id="receitas">
+        <div class="livro">
+            <h2 id="nomeReceita">Nome da receita</h2>
+
+            <h3>Ingredientes</h3>
+            <ul id="ingredientes"></ul>
+
+            <h3>Modo de preparo</h3>
+            <p id="preparo"></p>
+
+            <img id="imagemReceita" src="" alt="Imagem da receita">
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

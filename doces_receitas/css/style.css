@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    background-color: #ffffff;
+    color: #382923;
+    font-family: Georgia;
+}
+
+.faixa {
+    height: 60px;
+    background-image: url("../imagens/fundo.qua.png");
+    background-size: 300px;
+}
+
+nav {
+    padding: 15px;
+    text-align: right;
+}
+
+nav a {
+    margin-left: 15px;
+    color: #a52c27;
+}
+
+header {
+    text-align: center;
+}
+
+.logo {
+    display: block;
+    width: 250px;
+    height: 250px;
+    margin: 20px auto 10px;
+    border-radius: 50%;
+}
+
+h1,
+h2,
+h3 {
+    color: #a52c27;
+}
+
+.pesquisa {
+    margin: 20px auto 30px;
+}
+
+.pesquisa input {
+    width: 60%;
+    padding: 10px;
+    border: 1px solid #a52c27;
+}
+
+.pesquisa button {
+    padding: 10px 15px;
+    border: 0;
+    background-color: #b8322b;
+    color: white;
+}
+
+main {
+    padding: 20px 0;
+    border-top: 2px solid #a52c27;
+}
+
+.livro {
+    box-sizing: border-box;
+    width: 90%;
+    margin: 0 auto;
+    padding: 15px;
+    border: 1px solid #a52c27;
+    background-image: url("../imagens/download.png");
+   background-size: 100% 100%;
+background-repeat: no-repeat;
+background-position: center;
+}
+
+.livro h2 {
+    text-align: center;
+}
+
+.livro h3 {
+    margin-bottom: 5px;
+}
+
+.livro ul {
+    padding-left: 25px;
+}
+
+#preparo {
+    white-space: pre-line;
+}
+
+#imagemReceita {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    margin: 15px auto 0;
+}
+
+#imagemReceita[src=""] {
+    display: none;
+}

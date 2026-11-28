@@ -1,0 +1,56 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5ebd7;
+    color: #382923;
+    font-family: Georgia;
+}
+
+.caixa {
+    width: 90%;
+    max-width: 350px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: white;
+    background-image: url("../imagens/folha30.jfif");
+    background-size: cover;
+    border: 2px solid  #a52c27;
+}
+
+h1 {
+    color: #161616;
+    border-bottom: 2px solid #1b1b1b;
+    text-align: center;
+    margin-top: 40px;
+}
+
+label {
+    display: block;
+    margin-top: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #000000;
+    
+}
+
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #a52c27;
+    color: white;
+}
+
+.link {
+    margin-top: 15px;
+    text-align: center;
+}
+
+a {
+    color: #a52c27;
+}
