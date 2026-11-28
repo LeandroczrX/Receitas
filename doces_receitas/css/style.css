@@ -46,7 +46,7 @@ h3 {
 .pesquisa input {
     width: 60%;
     padding: 10px;
-    border: 1px solid #a52c27;
+    border: 1px #a52c27;
 }
 
 .pesquisa button {
