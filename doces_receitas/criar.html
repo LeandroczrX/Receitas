@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Criar Receita - Doces Receitas</title>
+
+    <!-- Arquivos CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/criar.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="faixa"></div>
+
+        <nav>
+            <a href="index.html">Receitas</a>
+            <a href="criar.html">Criar</a>
+            <a href="login.html">Login</a>
+        </nav>
+
+        <img class="logo"
+             src="imagens/logo2-removebg-preview.png"
+             alt="Logo Doces Receitas">
+
+        <h1>Compartilhe sua receita!</h1>
+    </header>
+
+    <main>
+
+        <div class="livro">
+
+            <h2>Criar nova receita</h2>
+
+            <form id="formReceita" class="formulario-receita">
+
+                <label for="nome">Nome da receita</label>
+                <input
+                    type="text"
+                    id="nome"
+                    placeholder="Digite o nome da receita"
+                    required
+                >
+
+                <label for="ingredientes">Ingredientes</label>
+                <textarea
+                    id="ingredientes"
+                    placeholder="Digite os ingredientes"
+                    required
+                ></textarea>
+
+                <label for="preparo">Modo de preparo</label>
+                <textarea
+                    id="preparo"
+                    placeholder="Modo de preparo"
+                    required
+                ></textarea>
+
+                <label for="imagem">Imagem</label>
+                <input
+                    type="file"
+                    id="imagem"
+                    accept="image/*"
+                >
+
+                <button type="submit">Salvar</button>
+
+            </form>
+
+            <div class="lista-cadastradas">
+
+                <h2>Receitas cadastradas:</h2>
+
+                <div id="listaReceitas"></div>
+
+            </div>
+
+        </div>
+
+    </main>
+    <script src="criar.js"></script>
+
+</body>
+</html>
